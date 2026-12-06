@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T23:00:32Z",
+ "updated": "2026-12-06T23:05:32Z",
  "week": 13,
  "in_progress": true,
- "win_prob": 0.999,
+ "win_prob": 0.998,
  "me_exp": 175.1,
- "opp_exp": 114.1,
+ "opp_exp": 115.0,
  "me_to_play": 3,
  "opp_to_play": 2,
  "me_playing": 2,
