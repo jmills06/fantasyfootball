@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T23:18:00Z",
+ "updated": "2026-12-11T01:20:32Z",
  "week": 14,
- "in_progress": false,
- "win_prob": 0.797,
- "me_exp": 150.8,
+ "in_progress": true,
+ "win_prob": 0.817,
+ "me_exp": 153.0,
  "opp_exp": 124.9,
- "me_to_play": 10,
+ "me_to_play": 9,
  "opp_to_play": 10,
- "me_playing": 0,
+ "me_playing": 1,
  "opp_playing": 0,
  "playoff_pct": 1.0
 }
