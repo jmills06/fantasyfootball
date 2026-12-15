@@ -1,13 +1,117 @@
 {
- "updated": "2026-12-15T06:18:01Z",
+ "updated": "2026-12-15T15:25:20Z",
  "week": 15,
  "in_progress": false,
- "win_prob": 0.906,
- "me_exp": 135.5,
- "opp_exp": 96.8,
+ "win_prob": 0.722,
+ "me_exp": 123.7,
+ "opp_exp": 106.4,
  "me_to_play": 10,
  "opp_to_play": 10,
  "me_playing": 0,
  "opp_playing": 0,
- "playoff_pct": 0.0
+ "playoff_pct": 0.0,
+ "season": {
+  "mode": "playoffs",
+  "bracket": [
+   [
+    {
+     "id": "g0_0",
+     "kind": "game",
+     "week": 15,
+     "round": "Semifinal",
+     "live": false,
+     "src": [],
+     "teams": [
+      {
+       "seed": 1,
+       "name": "Grits n Gravy",
+       "pts": null,
+       "odds": 0.12,
+       "win": false,
+       "lose": false,
+       "me": false
+      },
+      {
+       "seed": 4,
+       "name": "Fighting Gingers",
+       "pts": null,
+       "odds": 0.429,
+       "win": false,
+       "lose": false,
+       "me": false
+      }
+     ]
+    },
+    {
+     "id": "g0_1",
+     "kind": "game",
+     "week": 15,
+     "round": "Semifinal",
+     "live": false,
+     "src": [],
+     "teams": [
+      {
+       "seed": 2,
+       "name": "Silence of the Lamb",
+       "pts": null,
+       "odds": 0.237,
+       "win": false,
+       "lose": false,
+       "me": false
+      },
+      {
+       "seed": 3,
+       "name": "TeamJPKush#PaidButUnpaid",
+       "pts": null,
+       "odds": 0.214,
+       "win": false,
+       "lose": false,
+       "me": false
+      }
+     ]
+    }
+   ],
+   [
+    {
+     "id": "g1_0",
+     "kind": "game",
+     "week": 16,
+     "round": "Championship",
+     "live": false,
+     "src": [
+      "g0_0",
+      "g0_1"
+     ],
+     "teams": [
+      {
+       "seed": null,
+       "name": null,
+       "pts": null,
+       "odds": null,
+       "win": false,
+       "lose": false,
+       "me": false
+      },
+      {
+       "seed": null,
+       "name": null,
+       "pts": null,
+       "odds": null,
+       "win": false,
+       "lose": false,
+       "me": false
+      }
+     ]
+    }
+   ]
+  ],
+  "stakes": "none",
+  "round": "Consolation",
+  "status": "You missed the playoffs. Any games left are consolation games that don't affect the title.",
+  "champion_name": null,
+  "playoff_weeks": [
+   15,
+   16
+  ]
+ }
 }

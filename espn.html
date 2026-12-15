@@ -8,6 +8,7 @@
      DAKboard is a black screen, for as long as that request hangs. -->
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="assets/board.css">
+<script src="assets/season.js"></script>
 </head>
 <body>
 <!-- --cols: #, avatar, team, record, points-for, streak, FAAB remaining -->
@@ -27,7 +28,7 @@
   <div class="rule"></div>
 
   <div id="body" style="display:none;flex-direction:column;flex:1 1 auto;min-height:0;gap:18px">
-    <div class="blk">
+    <div class="blk" id="heroBlk">
       <div class="sec"><span id="heroLabel"></span><i></i></div>
       <div class="hero">
         <div class="top">
@@ -42,7 +43,7 @@
 
     <div class="blk grow" id="swapZone"></div>
 
-    <div class="blk">
+    <div class="blk" id="stripBlk">
       <div class="sec"><span id="mLabel"></span><i></i></div>
       <div class="mlist" id="mlist"></div>
     </div>
@@ -476,11 +477,22 @@ function render(){
 
   document.getElementById('insight').innerHTML = insightLine(analytics, live);
 
+  // Season views (assets/season.js): playoff bracket, champion week, offseason. Only when the analytics
+  // file carries a fresh `season` block; otherwise the board is exactly as before.
+  const S = typeof seasonBlock === 'function' ? seasonBlock(analytics) : null;
+  const quiet = S && (S.mode === 'champion' || S.mode === 'offseason');
+  document.getElementById('heroBlk').style.display = quiet ? 'none' : 'flex';
+  document.getElementById('stripBlk').style.display = quiet ? 'none' : 'flex';
+  const hl = typeof seasonHeroLabel === 'function' ? seasonHeroLabel(S, num(d.week), live) : null;
+  if (hl) document.getElementById('heroLabel').textContent = hl;
+  const playing = !S || S.stakes === 'title';
   document.getElementById('swapZone').innerHTML =
-    live ? renderLineup(d) : renderStandings(d);
+    quiet ? (S.mode === 'champion' ? seasonChampion(S, d.league || '') : seasonOffseason(S))
+    : (live && playing) ? renderLineup(d) : (S ? seasonBracket(S) : renderStandings(d));
+  if (S && !quiet) { requestAnimationFrame(drawSeasonLines); }
   mountStrip(d.matchups);
 
-  document.getElementById('movesBlk').style.display = live ? 'none' : 'flex';
+  document.getElementById('movesBlk').style.display = (live && !quiet) ? 'none' : 'flex';
   mountMoves(d.moves);
 
   // Timestamp comes from the payload, not the clock, so a board whose

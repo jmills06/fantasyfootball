@@ -261,3 +261,74 @@ html,body{background:#000;overflow:hidden;font-family:'Source Sans Pro',sans-ser
 .hero .ins:empty{display:none}
 .hero .ins b{color:var(--cream);font-weight:500}
 .hero .ins .dot{color:var(--cream-30);padding:0 10px}
+
+/* BOARD ADDITION: season views (assets/season.js) - playoff bracket, champion week, offseason.
+   Driven by the optional `season` block in analytics-*.json; absent block = board unchanged. */
+.sbk{position:relative;display:flex;gap:44px;flex:1 1 auto;min-height:420px;max-height:640px}
+.sbkl{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.bcol{flex:1;display:flex;flex-direction:column;min-width:0;position:relative;z-index:1}
+.bcol .rh{font-family:'Oswald',sans-serif;font-size:17px;letter-spacing:.16em;color:var(--cream-50);height:30px;white-space:nowrap}
+.bcol .slots{flex:1;display:flex;flex-direction:column;justify-content:space-around;gap:12px}
+.bsl{position:relative;background:#1a2a3b;border:1px solid var(--line);border-radius:10px}
+.bsl.zlive{border-color:rgba(var(--accent-rgb),.8)}
+.bsl .zlv{position:absolute;right:10px;top:-12px;font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:.12em;
+  padding:0 8px;border-radius:5px;background:var(--accent);color:var(--navy-dark)}
+.bt{display:grid;grid-template-columns:26px 1fr auto;align-items:center;gap:8px;height:46px;padding:0 12px;
+  font-family:'Oswald',sans-serif;font-size:23px}
+.bt+.bt{border-top:1px solid var(--line)}
+.bt .zsd{font-size:17px;color:var(--cream-50)}
+.bt .znm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--cream-80)}
+.bt .zpt{font-weight:500}
+.bt.zwin .znm,.bt.zwin .zpt{color:var(--green)} .bt.zlose{opacity:.38}
+.bt.zme .znm{color:var(--accent)}
+.bt.ztbd .znm{color:var(--cream-30);font-style:italic;font-family:'Source Sans Pro',sans-serif;font-size:20px}
+.bt .zbye{font-size:15px;letter-spacing:.12em;padding:1px 8px;border-radius:6px;background:rgba(224,165,46,.18);color:var(--gold)}
+.cup{position:absolute;left:0;right:0;top:calc(100% + 16px);display:flex;align-items:center;gap:10px;
+  font-family:'Oswald',sans-serif;font-size:24px;color:var(--gold)}
+.sodds{display:flex;flex-direction:column;gap:8px}
+.sodds .zo{display:grid;grid-template-columns:1fr 300px 70px;align-items:center;gap:14px;font-family:'Oswald',sans-serif;font-size:24px}
+.sodds .zo .znm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--cream-80)}
+.sodds .zo.zme .znm{color:var(--accent)}
+.sodds .zb{height:12px;border-radius:6px;background:rgba(255,255,255,.1);overflow:hidden}
+.sodds .zb i{display:block;height:100%;background:var(--gold);transform-origin:left}
+.sodds .zv{text-align:right}
+.sstat{margin-top:14px;font-size:22px;color:var(--cream-50)}
+.schamp{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;
+  padding:26px 20px 22px;border-radius:16px;border:2px solid rgba(224,165,46,.5);
+  background:radial-gradient(ellipse at 50% 25%,rgba(224,165,46,.22),rgba(224,165,46,.03) 60%,transparent)}
+.schamp .zyr{font-family:'Oswald',sans-serif;font-size:28px;letter-spacing:.28em;color:var(--gold)}
+.schamp .zwho{font-family:'Oswald',sans-serif;font-weight:600;font-size:84px;line-height:1.05}
+.schamp .zyou{font-family:'Oswald',sans-serif;font-size:26px;letter-spacing:.1em;padding:3px 20px;border-radius:10px;background:var(--gold);color:var(--navy-dark)}
+.schamp .zfacts{font-size:24px;color:var(--cream-80)} .schamp .zfacts.zsm{font-size:21px;color:var(--cream-50)}
+.schamp .zfin{font-size:30px;line-height:1.3}
+.schamp .zpath{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.schamp .zpath span{font-size:20px;padding:5px 12px;border-radius:8px;background:rgba(255,255,255,.07)}
+.conf{position:absolute;top:-40px;width:12px;height:20px;border-radius:2px;opacity:.85;animation:sfall linear infinite}
+@keyframes sfall{from{transform:translateY(0) rotate(0)}to{transform:translateY(1100px) rotate(720deg)}}
+.sres .zrd{font-family:'Oswald',sans-serif;font-size:16px;letter-spacing:.16em;color:var(--cream-50);margin-top:8px}
+.sres .zrl{font-size:23px;margin:4px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sres .zrl span{color:var(--cream-50)} .sres .zrl.zme b{color:var(--accent)}
+.shall{display:grid;grid-template-columns:1fr;gap:6px 30px}
+.shall.ztwo{grid-template-columns:1fr 1fr}
+.shall .zhl{display:grid;grid-template-columns:72px 1fr;font-size:23px}
+.shall .zhl .zy{font-family:'Oswald',sans-serif;color:var(--gold)}
+.shall .zhl .znm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sdef{display:flex;gap:22px;align-items:center;padding:16px 24px;border-radius:16px;border:2px solid rgba(224,165,46,.5);
+  background:linear-gradient(160deg,rgba(224,165,46,.16),rgba(224,165,46,.03) 60%,transparent);margin-bottom:16px}
+.sdef .zl{font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.22em;color:var(--gold)}
+.sdef .zwho{font-family:'Oswald',sans-serif;font-weight:600;font-size:50px;line-height:1.3}
+.sdef .zsub{font-size:21px;color:var(--cream-50)}
+.scd{display:flex;align-items:center;gap:24px;margin-bottom:16px;padding:6px 4px}
+.scd .zn{font-family:'Oswald',sans-serif;font-weight:600;font-size:92px;line-height:1;color:var(--accent)}
+.scd .zw{font-size:25px;color:var(--cream-80);line-height:1.3}
+.saw{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.saw .za{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 16px;min-width:0}
+.saw .za .zl{font-family:'Oswald',sans-serif;font-size:15px;letter-spacing:.16em;color:var(--cream-50)}
+.saw .za .zm{font-family:'Oswald',sans-serif;font-size:27px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.saw .za.zme .zm{color:var(--accent)}
+.saw .za .zv{font-size:19px;color:var(--cream-50);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scal .zev{display:grid;grid-template-columns:230px 1fr;gap:12px;font-size:22px;padding:6px 0;border-bottom:1px solid var(--line)}
+.scal .zev:last-child{border-bottom:0}
+.scal .zev .zd{font-family:'Oswald',sans-serif;color:var(--cream-50)}
+.scal .zev.zpast{opacity:.35}
+.scal .zev.znext span{color:var(--accent)}
