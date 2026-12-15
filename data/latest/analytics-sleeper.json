@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:00:32Z",
+ "updated": "2026-12-15T04:10:32Z",
  "week": 14,
  "in_progress": true,
  "win_prob": 1.0,
@@ -7,7 +7,7 @@
  "opp_exp": 150.3,
  "me_to_play": 0,
  "opp_to_play": 0,
- "me_playing": 1,
+ "me_playing": 0,
  "opp_playing": 0,
  "playoff_pct": 0.0
 }
