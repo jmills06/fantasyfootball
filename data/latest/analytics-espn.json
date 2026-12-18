@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:18:01Z",
+ "updated": "2026-12-18T01:20:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -28,13 +28,13 @@
      "kind": "game",
      "week": 15,
      "round": "Quarterfinal",
-     "live": false,
+     "live": true,
      "src": [],
      "teams": [
       {
        "seed": 4,
        "name": "Costco Hot Dogs",
-       "pts": null,
+       "pts": 2.56,
        "odds": 0.076,
        "win": false,
        "lose": false,
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": null,
+       "pts": 0.0,
        "odds": 0.031,
        "win": false,
        "lose": false,
