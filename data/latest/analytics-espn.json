@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:25:31Z",
+ "updated": "2026-12-18T02:30:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Costco Hot Dogs",
-       "pts": 9.8,
+       "pts": 10.74,
        "odds": 0.076,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 16.24,
+       "pts": 14.24,
        "odds": 0.044,
        "win": false,
        "lose": false,
