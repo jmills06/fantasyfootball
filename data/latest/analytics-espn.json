@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:25:32Z",
+ "updated": "2026-12-18T01:30:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -56,13 +56,13 @@
      "kind": "game",
      "week": 15,
      "round": "Quarterfinal",
-     "live": false,
+     "live": true,
      "src": [],
      "teams": [
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": null,
+       "pts": 0.0,
        "odds": 0.171,
        "win": false,
        "lose": false,
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": null,
+       "pts": 15.3,
        "odds": 0.089,
        "win": false,
        "lose": false,
@@ -84,13 +84,13 @@
      "kind": "game",
      "week": 15,
      "round": "Quarterfinal",
-     "live": false,
+     "live": true,
      "src": [],
      "teams": [
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": null,
+       "pts": 0.0,
        "odds": 0.159,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": null,
+       "pts": 6.76,
        "odds": 0.044,
        "win": false,
        "lose": false,
