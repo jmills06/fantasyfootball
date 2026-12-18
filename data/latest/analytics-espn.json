@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:40:32Z",
+ "updated": "2026-12-18T01:45:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": 15.3,
+       "pts": 18.5,
        "odds": 0.089,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 6.76,
+       "pts": 8.24,
        "odds": 0.044,
        "win": false,
        "lose": false,
