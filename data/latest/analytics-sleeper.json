@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:50:32Z",
+ "updated": "2026-12-19T23:55:32Z",
  "week": 15,
  "in_progress": true,
  "win_prob": 0.0,
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Fighting Gingers",
-       "pts": 37.4,
+       "pts": 38.5,
        "odds": 0.361,
        "win": false,
        "lose": false,
