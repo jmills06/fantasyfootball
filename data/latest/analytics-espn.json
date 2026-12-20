@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:00:32Z",
+ "updated": "2026-12-20T04:05:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Costco Hot Dogs",
-       "pts": 37.04,
+       "pts": 42.04,
        "odds": 0.105,
        "win": false,
        "lose": false,
