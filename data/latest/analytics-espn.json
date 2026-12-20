@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:30:32Z",
+ "updated": "2026-12-20T03:35:29Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -16,7 +16,7 @@
        "seed": 1,
        "name": "Forced Rankings",
        "pts": null,
-       "odds": 0.429,
+       "odds": 0.378,
        "win": false,
        "lose": false,
        "me": true
@@ -35,7 +35,7 @@
        "seed": 4,
        "name": "Costco Hot Dogs",
        "pts": 36.84,
-       "odds": 0.076,
+       "odds": 0.105,
        "win": false,
        "lose": false,
        "me": false
@@ -44,7 +44,7 @@
        "seed": 5,
        "name": "Sun God Sent",
        "pts": 0.0,
-       "odds": 0.031,
+       "odds": 0.045,
        "win": false,
        "lose": false,
        "me": false
@@ -63,7 +63,7 @@
        "seed": 2,
        "name": "Campbell's Shambles",
        "pts": 0.0,
-       "odds": 0.171,
+       "odds": 0.176,
        "win": false,
        "lose": false,
        "me": false
@@ -72,7 +72,7 @@
        "seed": 7,
        "name": "Mousa Baiz",
        "pts": 51.6,
-       "odds": 0.089,
+       "odds": 0.085,
        "win": false,
        "lose": false,
        "me": false
@@ -91,7 +91,7 @@
        "seed": 3,
        "name": "Junior Varsity",
        "pts": 18.14,
-       "odds": 0.159,
+       "odds": 0.125,
        "win": false,
        "lose": false,
        "me": false
@@ -100,7 +100,7 @@
        "seed": 6,
        "name": "Team Sparty",
        "pts": 59.42,
-       "odds": 0.044,
+       "odds": 0.086,
        "win": false,
        "lose": false,
        "me": false
@@ -124,7 +124,7 @@
        "seed": 1,
        "name": "Forced Rankings",
        "pts": null,
-       "odds": 0.429,
+       "odds": 0.378,
        "win": false,
        "lose": false,
        "me": true
