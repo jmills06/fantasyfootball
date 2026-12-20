@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:40:32Z",
+ "updated": "2026-12-20T20:45:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Costco Hot Dogs",
-       "pts": 92.56,
+       "pts": 91.56,
        "odds": 0.115,
        "win": false,
        "lose": false,
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 24.22,
+       "pts": 25.26,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": 114.7,
+       "pts": 124.2,
        "odds": 0.12,
        "win": false,
        "lose": false,
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 68.84,
+       "pts": 71.14,
        "odds": 0.15,
        "win": false,
        "lose": false,
