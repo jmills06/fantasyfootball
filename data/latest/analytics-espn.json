@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:05:32Z",
+ "updated": "2026-12-20T03:10:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 9.3,
+       "pts": 9.42,
        "odds": 0.159,
        "win": false,
        "lose": false,
