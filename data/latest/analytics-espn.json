@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:35:32Z",
+ "updated": "2026-12-20T23:40:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 52.08,
+       "pts": 54.28,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 160.06,
+       "pts": 158.06,
        "odds": 0.136,
        "win": false,
        "lose": false,
