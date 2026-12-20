@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:05:32Z",
+ "updated": "2026-12-20T18:10:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Costco Hot Dogs",
-       "pts": 53.02,
+       "pts": 60.96,
        "odds": 0.115,
        "win": false,
        "lose": false,
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 0.5,
+       "pts": 0.64,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 13.2,
+       "pts": 18.7,
        "odds": 0.136,
        "win": false,
        "lose": false,

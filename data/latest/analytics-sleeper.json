@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T18:05:32Z",
+ "updated": "2026-12-20T18:10:32Z",
  "week": 15,
  "in_progress": true,
  "win_prob": 0.0,
  "me_exp": 0.0,
- "opp_exp": 105.2,
+ "opp_exp": 105.1,
  "me_to_play": 10,
  "opp_to_play": 4,
  "me_playing": 0,
@@ -25,7 +25,7 @@
       {
        "seed": 1,
        "name": "Grits n Gravy",
-       "pts": 34.94,
+       "pts": 35.04,
        "odds": 0.308,
        "win": false,
        "lose": false,
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Fighting Gingers",
-       "pts": 48.66,
+       "pts": 52.74,
        "odds": 0.205,
        "win": false,
        "lose": false,
@@ -53,7 +53,7 @@
       {
        "seed": 2,
        "name": "Silence of the Lamb",
-       "pts": 89.34,
+       "pts": 92.54,
        "odds": 0.353,
        "win": false,
        "lose": false,
@@ -62,7 +62,7 @@
       {
        "seed": 3,
        "name": "TeamJPKush#PaidButUnpaid",
-       "pts": 32.5,
+       "pts": 34.5,
        "odds": 0.133,
        "win": false,
        "lose": false,
