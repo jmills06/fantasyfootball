@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:40:32Z",
+ "updated": "2026-12-20T19:45:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 21.08,
+       "pts": 21.96,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 94.12,
+       "pts": 95.52,
        "odds": 0.136,
        "win": false,
        "lose": false,
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": 91.5,
+       "pts": 95.3,
        "odds": 0.12,
        "win": false,
        "lose": false,
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 49.24,
+       "pts": 54.24,
        "odds": 0.15,
        "win": false,
        "lose": false,
