@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:00:32Z",
+ "updated": "2026-12-20T23:05:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 92.74,
+       "pts": 92.94,
        "odds": 0.15,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 112.92,
+       "pts": 115.92,
        "odds": 0.068,
        "win": false,
        "lose": false,
