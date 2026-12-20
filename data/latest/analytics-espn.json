@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:35:32Z",
+ "updated": "2026-12-20T19:40:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 90.82,
+       "pts": 94.12,
        "odds": 0.136,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 80.62,
+       "pts": 83.82,
        "odds": 0.068,
        "win": false,
        "lose": false,
