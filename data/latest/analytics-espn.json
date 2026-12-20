@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:25:32Z",
+ "updated": "2026-12-20T04:30:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Costco Hot Dogs",
-       "pts": 43.04,
+       "pts": 42.54,
        "odds": 0.105,
        "win": false,
        "lose": false,
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 32.24,
+       "pts": 32.54,
        "odds": 0.125,
        "win": false,
        "lose": false,
