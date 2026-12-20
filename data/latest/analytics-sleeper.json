@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:45:31Z",
+ "updated": "2026-12-20T02:50:31Z",
  "week": 15,
  "in_progress": true,
  "win_prob": 0.0,
@@ -25,7 +25,7 @@
       {
        "seed": 1,
        "name": "Grits n Gravy",
-       "pts": 16.94,
+       "pts": 18.54,
        "odds": 0.185,
        "win": false,
        "lose": false,
@@ -53,7 +53,7 @@
       {
        "seed": 2,
        "name": "Silence of the Lamb",
-       "pts": 45.4,
+       "pts": 44.4,
        "odds": 0.24,
        "win": false,
        "lose": false,
