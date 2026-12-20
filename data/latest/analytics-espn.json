@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:00:32Z",
+ "updated": "2026-12-20T20:05:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 99.42,
+       "pts": 99.62,
        "odds": 0.136,
        "win": false,
        "lose": false,
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": 97.5,
+       "pts": 100.0,
        "odds": 0.12,
        "win": false,
        "lose": false,
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 56.04,
+       "pts": 58.54,
        "odds": 0.15,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 90.52,
+       "pts": 91.22,
        "odds": 0.068,
        "win": false,
        "lose": false,
