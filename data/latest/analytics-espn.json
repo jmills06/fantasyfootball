@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:15:32Z",
+ "updated": "2026-12-20T04:20:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Costco Hot Dogs",
-       "pts": 42.14,
+       "pts": 42.64,
        "odds": 0.105,
        "win": false,
        "lose": false,
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": 57.3,
+       "pts": 65.0,
        "odds": 0.085,
        "win": false,
        "lose": false,
