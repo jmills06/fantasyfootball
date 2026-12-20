@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:10:32Z",
+ "updated": "2026-12-20T22:15:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 128.24,
+       "pts": 129.08,
        "odds": 0.136,
        "win": false,
        "lose": false,
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 82.44,
+       "pts": 83.74,
        "odds": 0.15,
        "win": false,
        "lose": false,
