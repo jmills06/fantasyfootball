@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:05:32Z",
+ "updated": "2026-12-20T23:10:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 143.78,
+       "pts": 145.88,
        "odds": 0.136,
        "win": false,
        "lose": false,
