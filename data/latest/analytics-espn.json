@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:55:32Z",
+ "updated": "2026-12-20T22:00:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 39.78,
+       "pts": 48.98,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": 126.92,
+       "pts": 127.02,
        "odds": 0.12,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 112.02,
+       "pts": 111.92,
        "odds": 0.068,
        "win": false,
        "lose": false,
