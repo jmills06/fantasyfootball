@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:00:32Z",
+ "updated": "2026-12-20T22:05:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 48.98,
+       "pts": 50.88,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 119.74,
+       "pts": 128.24,
        "odds": 0.136,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 111.92,
+       "pts": 112.92,
        "odds": 0.068,
        "win": false,
        "lose": false,
