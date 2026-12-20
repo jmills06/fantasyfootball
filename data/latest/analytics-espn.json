@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:35:31Z",
+ "updated": "2026-12-20T21:40:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 35.28,
+       "pts": 35.58,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 120.34,
+       "pts": 119.26,
        "odds": 0.136,
        "win": false,
        "lose": false,
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 78.44,
+       "pts": 81.94,
        "odds": 0.15,
        "win": false,
        "lose": false,
