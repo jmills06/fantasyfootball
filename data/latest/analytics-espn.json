@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:10:32Z",
+ "updated": "2026-12-20T19:15:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Costco Hot Dogs",
-       "pts": 73.56,
+       "pts": 74.86,
        "odds": 0.115,
        "win": false,
        "lose": false,
@@ -62,7 +62,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 83.52,
+       "pts": 80.42,
        "odds": 0.136,
        "win": false,
        "lose": false,
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": 77.1,
+       "pts": 80.1,
        "odds": 0.12,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 69.32,
+       "pts": 71.02,
        "odds": 0.068,
        "win": false,
        "lose": false,
