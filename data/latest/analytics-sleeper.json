@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T20:35:31Z",
+ "updated": "2026-12-20T20:40:32Z",
  "week": 15,
  "in_progress": true,
  "win_prob": 0.0,
  "me_exp": 0.0,
- "opp_exp": 99.0,
+ "opp_exp": 98.0,
  "me_to_play": 10,
  "opp_to_play": 4,
  "me_playing": 0,
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Fighting Gingers",
-       "pts": 101.96,
+       "pts": 104.46,
        "odds": 0.205,
        "win": false,
        "lose": false,
@@ -53,7 +53,7 @@
       {
        "seed": 2,
        "name": "Silence of the Lamb",
-       "pts": 103.44,
+       "pts": 103.64,
        "odds": 0.353,
        "win": false,
        "lose": false,
