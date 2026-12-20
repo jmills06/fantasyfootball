@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:15:32Z",
+ "updated": "2026-12-20T03:20:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": 49.6,
+       "pts": 51.6,
        "odds": 0.089,
        "win": false,
        "lose": false,
