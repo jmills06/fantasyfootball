@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:25:34Z",
+ "updated": "2026-12-21T00:30:46Z",
  "week": 15,
  "in_progress": true,
  "win_prob": 0.0,
@@ -53,7 +53,7 @@
       {
        "seed": 2,
        "name": "Silence of the Lamb",
-       "pts": 122.04,
+       "pts": 123.24,
        "odds": 0.353,
        "win": false,
        "lose": false,
