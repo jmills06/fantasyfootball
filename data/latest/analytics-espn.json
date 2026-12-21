@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:50:32Z",
+ "updated": "2026-12-21T03:55:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 79.48,
+       "pts": 80.48,
        "odds": 0.039,
        "win": false,
        "lose": false,
