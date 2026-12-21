@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:05:32Z",
+ "updated": "2026-12-21T04:15:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 135.82,
+       "pts": 137.82,
        "odds": 0.068,
        "win": false,
        "lose": false,

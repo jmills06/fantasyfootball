@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T04:10:32Z",
+ "updated": "2026-12-21T04:15:32Z",
  "week": 15,
  "in_progress": true,
  "win_prob": 0.0,
  "me_exp": 0.0,
- "opp_exp": 75.5,
+ "opp_exp": 74.5,
  "me_to_play": 10,
  "opp_to_play": 0,
  "me_playing": 0,
@@ -25,7 +25,7 @@
       {
        "seed": 1,
        "name": "Grits n Gravy",
-       "pts": 151.64,
+       "pts": 152.54,
        "odds": 0.308,
        "win": false,
        "lose": false,
@@ -34,7 +34,7 @@
       {
        "seed": 4,
        "name": "Fighting Gingers",
-       "pts": 136.68,
+       "pts": 137.48,
        "odds": 0.205,
        "win": false,
        "lose": false,
