@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:10:32Z",
+ "updated": "2026-12-21T02:20:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 73.58,
+       "pts": 74.88,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 103.94,
+       "pts": 106.04,
        "odds": 0.15,
        "win": false,
        "lose": false,
@@ -99,7 +99,7 @@
       {
        "seed": 6,
        "name": "Team Sparty",
-       "pts": 126.82,
+       "pts": 127.82,
        "odds": 0.068,
        "win": false,
        "lose": false,
