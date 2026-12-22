@@ -1,5 +1,15 @@
 {
- "updated": "2026-12-22T04:20:32Z",
+ "updated": "2026-12-22T08:18:02Z",
+ "week": 16,
+ "in_progress": false,
+ "win_prob": 0.0,
+ "me_exp": 0.0,
+ "opp_exp": 124.7,
+ "me_to_play": 0,
+ "opp_to_play": 10,
+ "me_playing": 0,
+ "opp_playing": 0,
+ "playoff_pct": 1.0,
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -28,16 +38,16 @@
      "kind": "game",
      "week": 15,
      "round": "Quarterfinal",
-     "live": true,
+     "live": false,
      "src": [],
      "teams": [
       {
        "seed": 4,
        "name": "Costco Hot Dogs",
        "pts": 99.3,
-       "odds": 0.115,
+       "odds": null,
        "win": false,
-       "lose": false,
+       "lose": true,
        "me": false
       },
       {
@@ -45,7 +55,7 @@
        "name": "Sun God Sent",
        "pts": 106.08,
        "odds": 0.039,
-       "win": false,
+       "win": true,
        "lose": false,
        "me": false
       }
@@ -56,7 +66,7 @@
      "kind": "game",
      "week": 15,
      "round": "Quarterfinal",
-     "live": true,
+     "live": false,
      "src": [],
      "teams": [
       {
@@ -64,7 +74,7 @@
        "name": "Campbell's Shambles",
        "pts": 170.62,
        "odds": 0.136,
-       "win": false,
+       "win": true,
        "lose": false,
        "me": false
       },
@@ -72,9 +82,9 @@
        "seed": 7,
        "name": "Mousa Baiz",
        "pts": 135.38,
-       "odds": 0.12,
+       "odds": null,
        "win": false,
-       "lose": false,
+       "lose": true,
        "me": false
       }
      ]
@@ -84,7 +94,7 @@
      "kind": "game",
      "week": 15,
      "round": "Quarterfinal",
-     "live": true,
+     "live": false,
      "src": [],
      "teams": [
       {
@@ -92,7 +102,7 @@
        "name": "Junior Varsity",
        "pts": 137.84,
        "odds": 0.15,
-       "win": false,
+       "win": true,
        "lose": false,
        "me": false
       },
@@ -100,9 +110,9 @@
        "seed": 6,
        "name": "Team Sparty",
        "pts": 137.82,
-       "odds": 0.068,
+       "odds": null,
        "win": false,
-       "lose": false,
+       "lose": true,
        "me": false
       }
      ]
@@ -130,10 +140,10 @@
        "me": true
       },
       {
-       "seed": null,
-       "name": null,
+       "seed": 5,
+       "name": "Sun God Sent",
        "pts": null,
-       "odds": null,
+       "odds": 0.039,
        "win": false,
        "lose": false,
        "me": false
@@ -152,19 +162,19 @@
      ],
      "teams": [
       {
-       "seed": null,
-       "name": null,
+       "seed": 2,
+       "name": "Campbell's Shambles",
        "pts": null,
-       "odds": null,
+       "odds": 0.136,
        "win": false,
        "lose": false,
        "me": false
       },
       {
-       "seed": null,
-       "name": null,
+       "seed": 3,
+       "name": "Junior Varsity",
        "pts": null,
-       "odds": null,
+       "odds": 0.15,
        "win": false,
        "lose": false,
        "me": false
@@ -206,9 +216,9 @@
     }
    ]
   ],
-  "stakes": "bye",
-  "round": "Bye",
-  "status": "You are the 1st seed with a first-round bye in week 15: that week's score doesn't count; you play the semifinal in week 16.",
+  "stakes": "title",
+  "round": "Semifinal",
+  "status": "Playoffs: Semifinal in week 16, your 1st seed vs Sun God Sent (5th seed).",
   "champion_name": null,
   "playoff_weeks": [
    15,
