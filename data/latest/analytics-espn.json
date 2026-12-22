@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:19:01Z",
+ "updated": "2026-12-22T01:20:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 81.48,
+       "pts": 81.58,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -71,7 +71,7 @@
       {
        "seed": 7,
        "name": "Mousa Baiz",
-       "pts": 129.38,
+       "pts": 139.38,
        "odds": 0.12,
        "win": false,
        "lose": false,
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 113.04,
+       "pts": 112.74,
        "odds": 0.15,
        "win": false,
        "lose": false,
