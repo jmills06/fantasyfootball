@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:20:05Z",
+ "updated": "2026-12-22T18:17:56Z",
  "week": 16,
  "in_progress": false,
  "win_prob": 0.0,
@@ -54,7 +54,7 @@
        "seed": 5,
        "name": "Sun God Sent",
        "pts": 106.08,
-       "odds": 0.1,
+       "odds": 0.098,
        "win": true,
        "lose": false,
        "me": false
@@ -73,7 +73,7 @@
        "seed": 2,
        "name": "Campbell's Shambles",
        "pts": 170.62,
-       "odds": 0.263,
+       "odds": 0.26,
        "win": true,
        "lose": false,
        "me": false
@@ -101,7 +101,7 @@
        "seed": 3,
        "name": "Junior Varsity",
        "pts": 137.84,
-       "odds": 0.274,
+       "odds": 0.279,
        "win": true,
        "lose": false,
        "me": false
@@ -143,7 +143,7 @@
        "seed": 5,
        "name": "Sun God Sent",
        "pts": null,
-       "odds": 0.1,
+       "odds": 0.098,
        "win": false,
        "lose": false,
        "me": false
@@ -165,7 +165,7 @@
        "seed": 2,
        "name": "Campbell's Shambles",
        "pts": null,
-       "odds": 0.263,
+       "odds": 0.26,
        "win": false,
        "lose": false,
        "me": false
@@ -174,7 +174,7 @@
        "seed": 3,
        "name": "Junior Varsity",
        "pts": null,
-       "odds": 0.274,
+       "odds": 0.279,
        "win": false,
        "lose": false,
        "me": false
