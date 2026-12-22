@@ -1,15 +1,5 @@
 {
- "updated": "2026-12-22T04:25:32Z",
- "week": 15,
- "in_progress": true,
- "win_prob": 0.0,
- "me_exp": 0.0,
- "opp_exp": 74.0,
- "me_to_play": 10,
- "opp_to_play": 0,
- "me_playing": 0,
- "opp_playing": 0,
- "playoff_pct": 0.0,
+ "updated": "2026-12-22T05:17:58Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -19,7 +9,7 @@
      "kind": "game",
      "week": 15,
      "round": "Semifinal",
-     "live": true,
+     "live": false,
      "src": [],
      "teams": [
       {
@@ -27,7 +17,7 @@
        "name": "Grits n Gravy",
        "pts": 181.34,
        "odds": 0.308,
-       "win": false,
+       "win": true,
        "lose": false,
        "me": false
       },
@@ -35,9 +25,9 @@
        "seed": 4,
        "name": "Fighting Gingers",
        "pts": 137.48,
-       "odds": 0.205,
+       "odds": null,
        "win": false,
-       "lose": false,
+       "lose": true,
        "me": false
       }
      ]
@@ -47,16 +37,16 @@
      "kind": "game",
      "week": 15,
      "round": "Semifinal",
-     "live": true,
+     "live": false,
      "src": [],
      "teams": [
       {
        "seed": 2,
        "name": "Silence of the Lamb",
        "pts": 123.24,
-       "odds": 0.353,
+       "odds": null,
        "win": false,
-       "lose": false,
+       "lose": true,
        "me": false
       },
       {
@@ -64,7 +54,7 @@
        "name": "TeamJPKush#PaidButUnpaid",
        "pts": 136.86,
        "odds": 0.133,
-       "win": false,
+       "win": true,
        "lose": false,
        "me": false
       }
@@ -84,19 +74,19 @@
      ],
      "teams": [
       {
-       "seed": null,
-       "name": null,
+       "seed": 1,
+       "name": "Grits n Gravy",
        "pts": null,
-       "odds": null,
+       "odds": 0.308,
        "win": false,
        "lose": false,
        "me": false
       },
       {
-       "seed": null,
-       "name": null,
+       "seed": 3,
+       "name": "TeamJPKush#PaidButUnpaid",
        "pts": null,
-       "odds": null,
+       "odds": 0.133,
        "win": false,
        "lose": false,
        "me": false
