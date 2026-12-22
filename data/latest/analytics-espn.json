@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:35:32Z",
+ "updated": "2026-12-22T03:40:32Z",
  "season": {
   "mode": "playoffs",
   "bracket": [
@@ -43,7 +43,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 97.38,
+       "pts": 97.28,
        "odds": 0.039,
        "win": false,
        "lose": false,
@@ -90,7 +90,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 135.84,
+       "pts": 136.34,
        "odds": 0.15,
        "win": false,
        "lose": false,
