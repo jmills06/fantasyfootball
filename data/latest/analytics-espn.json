@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-25T01:05:32Z",
+ "updated": "2026-12-25T01:20:32Z",
  "week": 16,
- "in_progress": false,
- "win_prob": 0.747,
+ "in_progress": true,
+ "win_prob": 0.746,
  "me_exp": 149.4,
- "opp_exp": 128.7,
+ "opp_exp": 128.8,
  "me_to_play": 10,
- "opp_to_play": 10,
+ "opp_to_play": 8,
  "me_playing": 0,
- "opp_playing": 0,
+ "opp_playing": 2,
  "playoff_pct": 1.0,
  "season": {
   "mode": "playoffs",
@@ -124,7 +124,7 @@
      "kind": "game",
      "week": 16,
      "round": "Semifinal",
-     "live": false,
+     "live": true,
      "src": [
       "b1",
       "g0_2"
@@ -133,7 +133,7 @@
       {
        "seed": 1,
        "name": "Forced Rankings",
-       "pts": null,
+       "pts": 0.0,
        "odds": 0.375,
        "win": false,
        "lose": false,
@@ -142,7 +142,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": null,
+       "pts": 0.9,
        "odds": 0.095,
        "win": false,
        "lose": false,
@@ -155,7 +155,7 @@
      "kind": "game",
      "week": 16,
      "round": "Semifinal",
-     "live": false,
+     "live": true,
      "src": [
       "g0_0",
       "g0_1"
@@ -164,7 +164,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": null,
+       "pts": 0.0,
        "odds": 0.262,
        "win": false,
        "lose": false,
@@ -173,7 +173,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": null,
+       "pts": 10.0,
        "odds": 0.268,
        "win": false,
        "lose": false,
