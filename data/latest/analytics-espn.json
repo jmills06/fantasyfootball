@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T19:17:59Z",
+ "updated": "2026-12-25T20:19:02Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.57,
- "me_exp": 141.8,
+ "win_prob": 0.567,
+ "me_exp": 141.5,
  "opp_exp": 136.7,
  "me_to_play": 9,
  "opp_to_play": 8,
@@ -133,7 +133,7 @@
       {
        "seed": 1,
        "name": "Forced Rankings",
-       "pts": 0.82,
+       "pts": 6.68,
        "odds": 0.375,
        "win": false,
        "lose": false,
@@ -173,7 +173,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 18.3,
+       "pts": 34.8,
        "odds": 0.268,
        "win": false,
        "lose": false,
