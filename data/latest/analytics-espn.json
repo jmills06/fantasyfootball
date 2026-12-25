@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T01:20:32Z",
+ "updated": "2026-12-25T01:25:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.746,
+ "win_prob": 0.728,
  "me_exp": 149.4,
- "opp_exp": 128.8,
+ "opp_exp": 130.6,
  "me_to_play": 10,
  "opp_to_play": 8,
  "me_playing": 0,
@@ -142,7 +142,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 0.9,
+       "pts": 3.9,
        "odds": 0.095,
        "win": false,
        "lose": false,
@@ -173,7 +173,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 10.0,
+       "pts": 11.3,
        "odds": 0.268,
        "win": false,
        "lose": false,
