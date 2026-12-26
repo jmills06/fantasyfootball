@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T01:17:58Z",
+ "updated": "2026-12-26T02:18:02Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.695,
- "me_exp": 86.5,
+ "win_prob": 0.641,
+ "me_exp": 82.9,
  "opp_exp": 74.5,
  "me_to_play": 7,
  "opp_to_play": 7,
@@ -95,7 +95,7 @@
       {
        "seed": 3,
        "name": "TeamJPKush#PaidButUnpaid",
-       "pts": 18.6,
+       "pts": 36.1,
        "odds": 0.459,
        "win": false,
        "lose": false,
