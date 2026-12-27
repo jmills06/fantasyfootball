@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T02:15:32Z",
+ "updated": "2026-12-27T02:20:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.491,
+ "win_prob": 0.509,
  "me_exp": 141.3,
- "opp_exp": 141.8,
+ "opp_exp": 140.8,
  "me_to_play": 6,
  "opp_to_play": 4,
  "me_playing": 1,
@@ -142,7 +142,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 76.18,
+       "pts": 75.18,
        "odds": 0.095,
        "win": false,
        "lose": false,
