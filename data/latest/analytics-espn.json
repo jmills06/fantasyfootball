@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T21:00:32Z",
+ "updated": "2026-12-27T21:05:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.926,
+ "win_prob": 0.919,
  "me_exp": 133.7,
- "opp_exp": 109.2,
+ "opp_exp": 110.1,
  "me_to_play": 4,
  "opp_to_play": 2,
  "me_playing": 2,
@@ -133,7 +133,7 @@
       {
        "seed": 1,
        "name": "Forced Rankings",
-       "pts": 81.0,
+       "pts": 81.5,
        "odds": 0.333,
        "win": false,
        "lose": false,
@@ -142,7 +142,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 83.78,
+       "pts": 84.9,
        "odds": 0.105,
        "win": false,
        "lose": false,
@@ -164,7 +164,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 129.5,
+       "pts": 131.18,
        "odds": 0.228,
        "win": false,
        "lose": false,
