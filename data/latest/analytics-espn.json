@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T22:30:32Z",
+ "updated": "2026-12-27T22:35:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.947,
- "me_exp": 136.2,
+ "win_prob": 0.955,
+ "me_exp": 137.4,
  "opp_exp": 110.0,
  "me_to_play": 3,
  "opp_to_play": 2,
@@ -133,7 +133,7 @@
       {
        "seed": 1,
        "name": "Forced Rankings",
-       "pts": 90.3,
+       "pts": 91.7,
        "odds": 0.333,
        "win": false,
        "lose": false,
@@ -164,7 +164,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 133.92,
+       "pts": 134.22,
        "odds": 0.228,
        "win": false,
        "lose": false,
