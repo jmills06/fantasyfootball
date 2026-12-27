@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T20:35:32Z",
+ "updated": "2026-12-27T20:40:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.888,
- "me_exp": 135.0,
- "opp_exp": 113.3,
+ "win_prob": 0.861,
+ "me_exp": 134.7,
+ "opp_exp": 115.5,
  "me_to_play": 4,
  "opp_to_play": 2,
  "me_playing": 2,
@@ -133,7 +133,7 @@
       {
        "seed": 1,
        "name": "Forced Rankings",
-       "pts": 77.3,
+       "pts": 78.1,
        "odds": 0.333,
        "win": false,
        "lose": false,
@@ -142,7 +142,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 82.78,
+       "pts": 85.62,
        "odds": 0.105,
        "win": false,
        "lose": false,
@@ -164,7 +164,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 110.64,
+       "pts": 114.14,
        "odds": 0.228,
        "win": false,
        "lose": false,
@@ -173,7 +173,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 109.6,
+       "pts": 112.16,
        "odds": 0.333,
        "win": false,
        "lose": false,
