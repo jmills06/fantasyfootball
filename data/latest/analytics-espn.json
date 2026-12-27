@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T22:00:32Z",
+ "updated": "2026-12-27T22:05:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.911,
- "me_exp": 132.2,
+ "win_prob": 0.932,
+ "me_exp": 134.5,
  "opp_exp": 110.0,
  "me_to_play": 3,
  "opp_to_play": 2,
@@ -133,7 +133,7 @@
       {
        "seed": 1,
        "name": "Forced Rankings",
-       "pts": 83.7,
+       "pts": 86.6,
        "odds": 0.333,
        "win": false,
        "lose": false,
@@ -164,7 +164,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 133.02,
+       "pts": 134.12,
        "odds": 0.228,
        "win": false,
        "lose": false,
@@ -173,7 +173,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 113.46,
+       "pts": 113.96,
        "odds": 0.333,
        "win": false,
        "lose": false,
