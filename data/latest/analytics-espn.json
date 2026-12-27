@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:25:32Z",
+ "updated": "2026-12-27T23:30:32Z",
  "week": 16,
  "in_progress": true,
  "win_prob": 0.95,
@@ -164,7 +164,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": 141.82,
+       "pts": 142.02,
        "odds": 0.228,
        "win": false,
        "lose": false,
