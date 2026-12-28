@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T03:00:32Z",
+ "updated": "2026-12-28T03:15:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.93,
- "me_exp": 143.5,
- "opp_exp": 125.3,
+ "win_prob": 0.914,
+ "me_exp": 143.8,
+ "opp_exp": 127.1,
  "me_to_play": 1,
  "opp_to_play": 1,
  "me_playing": 2,
@@ -133,7 +133,7 @@
       {
        "seed": 1,
        "name": "Forced Rankings",
-       "pts": 119.04,
+       "pts": 119.68,
        "odds": 0.333,
        "win": false,
        "lose": false,
@@ -142,7 +142,7 @@
       {
        "seed": 5,
        "name": "Sun God Sent",
-       "pts": 107.8,
+       "pts": 109.7,
        "odds": 0.105,
        "win": false,
        "lose": false,
