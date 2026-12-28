@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:35:32Z",
+ "updated": "2026-12-28T03:40:32Z",
  "week": 16,
  "in_progress": true,
  "win_prob": 0.874,
@@ -86,7 +86,7 @@
       {
        "seed": 1,
        "name": "Grits n Gravy",
-       "pts": 75.3,
+       "pts": 76.6,
        "odds": 0.233,
        "win": false,
        "lose": false,
