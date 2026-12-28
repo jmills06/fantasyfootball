@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T23:55:32Z",
+ "updated": "2026-12-28T00:00:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.937,
- "me_exp": 133.7,
+ "win_prob": 0.936,
+ "me_exp": 133.6,
  "opp_exp": 110.0,
  "me_to_play": 3,
  "opp_to_play": 2,
@@ -173,7 +173,7 @@
       {
        "seed": 3,
        "name": "Junior Varsity",
-       "pts": 129.36,
+       "pts": 129.26,
        "odds": 0.333,
        "win": false,
        "lose": false,
