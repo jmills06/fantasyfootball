@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29T00:18:01Z",
+ "updated": "2026-12-29T01:20:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.874,
- "me_exp": 84.3,
+ "win_prob": 0.865,
+ "me_exp": 83.8,
  "opp_exp": 72.2,
- "me_to_play": 3,
+ "me_to_play": 2,
  "opp_to_play": 0,
- "me_playing": 0,
+ "me_playing": 1,
  "opp_playing": 0,
  "playoff_pct": 0.0,
  "season": {
@@ -86,7 +86,7 @@
       {
        "seed": 1,
        "name": "Grits n Gravy",
-       "pts": 77.1,
+       "pts": 87.1,
        "odds": 0.233,
        "win": false,
        "lose": false,
