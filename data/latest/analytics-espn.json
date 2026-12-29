@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T04:25:32Z",
- "week": 16,
- "in_progress": true,
- "win_prob": 1.0,
- "me_exp": 133.0,
- "opp_exp": 121.7,
- "me_to_play": 0,
- "opp_to_play": 0,
+ "updated": "2026-12-29T09:18:01Z",
+ "week": 17,
+ "in_progress": false,
+ "win_prob": 0.738,
+ "me_exp": 150.0,
+ "opp_exp": 130.1,
+ "me_to_play": 10,
+ "opp_to_play": 10,
  "me_playing": 0,
  "opp_playing": 0,
  "playoff_pct": 1.0,
@@ -54,7 +54,7 @@
        "seed": 5,
        "name": "Sun God Sent",
        "pts": 106.08,
-       "odds": 0.105,
+       "odds": null,
        "win": true,
        "lose": false,
        "me": false
@@ -101,7 +101,7 @@
        "seed": 3,
        "name": "Junior Varsity",
        "pts": 137.84,
-       "odds": 0.333,
+       "odds": null,
        "win": true,
        "lose": false,
        "me": false
@@ -124,7 +124,7 @@
      "kind": "game",
      "week": 16,
      "round": "Semifinal",
-     "live": true,
+     "live": false,
      "src": [
       "b1",
       "g0_2"
@@ -135,7 +135,7 @@
        "name": "Forced Rankings",
        "pts": 132.98,
        "odds": 0.333,
-       "win": false,
+       "win": true,
        "lose": false,
        "me": true
       },
@@ -143,9 +143,9 @@
        "seed": 5,
        "name": "Sun God Sent",
        "pts": 121.7,
-       "odds": 0.105,
+       "odds": null,
        "win": false,
-       "lose": false,
+       "lose": true,
        "me": false
       }
      ]
@@ -155,7 +155,7 @@
      "kind": "game",
      "week": 16,
      "round": "Semifinal",
-     "live": true,
+     "live": false,
      "src": [
       "g0_0",
       "g0_1"
@@ -166,7 +166,7 @@
        "name": "Campbell's Shambles",
        "pts": 152.22,
        "odds": 0.228,
-       "win": false,
+       "win": true,
        "lose": false,
        "me": false
       },
@@ -174,9 +174,9 @@
        "seed": 3,
        "name": "Junior Varsity",
        "pts": 130.66,
-       "odds": 0.333,
+       "odds": null,
        "win": false,
-       "lose": false,
+       "lose": true,
        "me": false
       }
      ]
@@ -195,19 +195,19 @@
      ],
      "teams": [
       {
-       "seed": null,
-       "name": null,
+       "seed": 1,
+       "name": "Forced Rankings",
        "pts": null,
-       "odds": null,
+       "odds": 0.333,
        "win": false,
        "lose": false,
-       "me": false
+       "me": true
       },
       {
-       "seed": null,
-       "name": null,
+       "seed": 2,
+       "name": "Campbell's Shambles",
        "pts": null,
-       "odds": null,
+       "odds": 0.228,
        "win": false,
        "lose": false,
        "me": false
@@ -217,8 +217,8 @@
    ]
   ],
   "stakes": "title",
-  "round": "Semifinal",
-  "status": "Playoffs: Semifinal in week 16, your 1st seed vs Sun God Sent (5th seed).",
+  "round": "Championship",
+  "status": "Playoffs: Championship in week 17, your 1st seed vs Campbell's Shambles (2nd seed).",
   "champion_name": null,
   "playoff_weeks": [
    15,
