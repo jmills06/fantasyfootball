@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-29T04:25:32Z",
- "week": 16,
- "in_progress": true,
- "win_prob": 0.714,
- "me_exp": 77.0,
- "opp_exp": 72.2,
- "me_to_play": 2,
- "opp_to_play": 0,
- "me_playing": 0,
- "opp_playing": 0,
- "playoff_pct": 0.0,
+ "updated": "2026-12-29T06:18:02Z",
  "season": {
-  "mode": "playoffs",
+  "mode": "champion",
   "bracket": [
    [
     {
@@ -26,7 +16,7 @@
        "seed": 1,
        "name": "Grits n Gravy",
        "pts": 181.34,
-       "odds": 0.233,
+       "odds": null,
        "win": true,
        "lose": false,
        "me": false
@@ -63,7 +53,7 @@
        "seed": 3,
        "name": "TeamJPKush#PaidButUnpaid",
        "pts": 136.86,
-       "odds": 0.767,
+       "odds": null,
        "win": true,
        "lose": false,
        "me": false
@@ -77,7 +67,7 @@
      "kind": "game",
      "week": 16,
      "round": "Championship",
-     "live": true,
+     "live": false,
      "src": [
       "g0_0",
       "g0_1"
@@ -87,17 +77,17 @@
        "seed": 1,
        "name": "Grits n Gravy",
        "pts": 107.5,
-       "odds": 0.233,
+       "odds": null,
        "win": false,
-       "lose": false,
+       "lose": true,
        "me": false
       },
       {
        "seed": 3,
        "name": "TeamJPKush#PaidButUnpaid",
        "pts": 156.74,
-       "odds": 0.767,
-       "win": false,
+       "odds": null,
+       "win": true,
        "lose": false,
        "me": false
       }
@@ -105,13 +95,195 @@
     }
    ]
   ],
-  "stakes": "none",
-  "round": "Consolation",
-  "status": "You missed the playoffs. Any games left are consolation games that don't affect the title.",
-  "champion_name": null,
+  "stakes": "season_over",
+  "round": null,
+  "status": "You missed the playoffs. TeamJPKush#PaidButUnpaid won the title.",
+  "champion_name": "TeamJPKush#PaidButUnpaid",
   "playoff_weeks": [
    15,
    16
-  ]
+  ],
+  "champion": {
+   "name": "TeamJPKush#PaidButUnpaid",
+   "season": 2026,
+   "seed": 3,
+   "record": "9-5",
+   "pf": 1814.2,
+   "me": false,
+   "until": "2027-01-05T01:15:00Z",
+   "final": {
+    "pts": 156.74,
+    "opp_pts": 107.5,
+    "week": 16,
+    "opp": "Grits n Gravy"
+   },
+   "path": [
+    {
+     "round": "Semifinal",
+     "opp": "Silence of the Lamb",
+     "pts": 136.86,
+     "opp_pts": 123.24
+    },
+    {
+     "round": "Championship",
+     "opp": "Grits n Gravy",
+     "pts": 156.74,
+     "opp_pts": 107.5
+    }
+   ],
+   "runner_up": {
+    "name": "Grits n Gravy",
+    "seed": 1
+   }
+  },
+  "champions": [
+   {
+    "season": 2026,
+    "name": "TeamJPKush#PaidButUnpaid"
+   },
+   {
+    "season": 2025,
+    "name": "Fighting Gingers"
+   },
+   {
+    "season": 2024,
+    "name": "Silence of the Lamb"
+   },
+   {
+    "season": 2023,
+    "name": "Fighting Gingers"
+   },
+   {
+    "season": 2022,
+    "name": "Fighting Gingers"
+   },
+   {
+    "season": 2021,
+    "name": "kneecaps for breakfast"
+   }
+  ],
+  "awards": [
+   {
+    "award": "Points leader",
+    "name": "Grits n Gravy",
+    "value": "1,942.6 pts",
+    "me": false
+   },
+   {
+    "award": "Best all-play",
+    "name": "Silence of the Lamb",
+    "value": "62-36 (63%)",
+    "me": false
+   },
+   {
+    "award": "Luckiest",
+    "name": "Grits n Gravy",
+    "value": "+1.6 wins vs all-play",
+    "me": false
+   },
+   {
+    "award": "Unluckiest",
+    "name": "Jake's Predecessor",
+    "value": "-1.0 wins vs all-play",
+    "me": true
+   },
+   {
+    "award": "Best lineup setter",
+    "name": "Silence of the Lamb",
+    "value": "89% of optimal",
+    "me": false
+   },
+   {
+    "award": "Highest week",
+    "name": "Grits n Gravy",
+    "value": "218.0 pts \u00b7 week 12",
+    "me": false
+   },
+   {
+    "award": "Biggest blowout",
+    "name": "Grits n Gravy",
+    "value": "218.0\u201381.7 \u00b7 week 12",
+    "me": false
+   },
+   {
+    "award": "Lowest week",
+    "name": "Jake's Predecessor",
+    "value": "0.0 pts \u00b7 week 15",
+    "me": true
+   }
+  ],
+  "calendar": [
+   {
+    "date": "2027-02-14",
+    "label": "Super Bowl LXI",
+    "approx": false,
+    "month_only": false,
+    "when": "Sun Feb 14",
+    "days": 47,
+    "past": false,
+    "note": null
+   },
+   {
+    "date": "2027-03-01",
+    "label": "NFL Scouting Combine",
+    "approx": true,
+    "month_only": false,
+    "when": "~Mon Mar 1",
+    "days": 62,
+    "past": false,
+    "note": null
+   },
+   {
+    "date": "2027-03-10",
+    "label": "NFL free agency opens",
+    "approx": true,
+    "month_only": false,
+    "when": "~Wed Mar 10",
+    "days": 71,
+    "past": false,
+    "note": null
+   },
+   {
+    "date": "2027-04-29",
+    "label": "NFL Draft, round 1",
+    "approx": true,
+    "month_only": false,
+    "when": "~Thu Apr 29",
+    "days": 121,
+    "past": false,
+    "note": null
+   },
+   {
+    "date": "2027-05",
+    "label": "Laces Out rookie draft",
+    "approx": false,
+    "month_only": true,
+    "when": "May (date TBD)",
+    "days": null,
+    "past": false,
+    "note": null
+   },
+   {
+    "date": "2027-05-01",
+    "label": "Preseason ADP tracking starts",
+    "approx": false,
+    "month_only": false,
+    "when": "Sat May 1",
+    "days": 123,
+    "past": false,
+    "note": null
+   },
+   {
+    "date": "2027-09-09",
+    "label": "NFL kickoff",
+    "approx": true,
+    "month_only": false,
+    "when": "~Thu Sep 9",
+    "days": 254,
+    "past": false,
+    "note": null
+   }
+  ],
+  "next_season": 2027
  }
 }
