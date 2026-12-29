@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T04:00:32Z",
+ "updated": "2026-12-29T04:05:32Z",
  "week": 16,
  "in_progress": true,
  "win_prob": 1.0,
- "me_exp": 130.7,
- "opp_exp": 122.5,
+ "me_exp": 133.3,
+ "opp_exp": 122.0,
  "me_to_play": 0,
  "opp_to_play": 0,
  "me_playing": 1,
@@ -133,7 +133,7 @@
       {
        "seed": 1,
        "name": "Forced Rankings",
-       "pts": 129.98,
+       "pts": 132.98,
        "odds": 0.333,
        "win": false,
        "lose": false,

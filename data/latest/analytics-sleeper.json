@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T04:00:32Z",
+ "updated": "2026-12-29T04:05:32Z",
  "week": 16,
  "in_progress": true,
- "win_prob": 0.748,
- "me_exp": 78.0,
+ "win_prob": 0.728,
+ "me_exp": 77.4,
  "opp_exp": 72.2,
  "me_to_play": 2,
  "opp_to_play": 0,
@@ -86,7 +86,7 @@
       {
        "seed": 1,
        "name": "Grits n Gravy",
-       "pts": 105.5,
+       "pts": 105.4,
        "odds": 0.233,
        "win": false,
        "lose": false,
@@ -95,7 +95,7 @@
       {
        "seed": 3,
        "name": "TeamJPKush#PaidButUnpaid",
-       "pts": 156.74,
+       "pts": 156.84,
        "odds": 0.767,
        "win": false,
        "lose": false,
