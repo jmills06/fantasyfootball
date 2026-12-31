@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:18:02Z",
+ "updated": "2026-12-31T00:18:02Z",
  "season": {
   "mode": "champion",
   "bracket": [
@@ -219,7 +219,7 @@
     "approx": false,
     "month_only": false,
     "when": "Sun Feb 14",
-    "days": 46,
+    "days": 45,
     "past": false,
     "note": null
    },
@@ -229,7 +229,7 @@
     "approx": true,
     "month_only": false,
     "when": "~Mon Mar 1",
-    "days": 61,
+    "days": 60,
     "past": false,
     "note": null
    },
@@ -239,7 +239,7 @@
     "approx": true,
     "month_only": false,
     "when": "~Wed Mar 10",
-    "days": 70,
+    "days": 69,
     "past": false,
     "note": null
    },
@@ -249,7 +249,7 @@
     "approx": true,
     "month_only": false,
     "when": "~Thu Apr 29",
-    "days": 120,
+    "days": 119,
     "past": false,
     "note": null
    },
@@ -269,7 +269,7 @@
     "approx": false,
     "month_only": false,
     "when": "Sat May 1",
-    "days": 122,
+    "days": 121,
     "past": false,
     "note": null
    },
@@ -279,7 +279,7 @@
     "approx": true,
     "month_only": false,
     "when": "~Thu Sep 9",
-    "days": 253,
+    "days": 252,
     "past": false,
     "note": null
    }
