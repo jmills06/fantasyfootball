@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T01:20:32Z",
+ "updated": "2027-01-01T01:25:32Z",
  "week": 17,
  "in_progress": true,
- "win_prob": 0.692,
+ "win_prob": 0.661,
  "me_exp": 151.3,
- "opp_exp": 135.6,
+ "opp_exp": 138.3,
  "me_to_play": 10,
  "opp_to_play": 9,
  "me_playing": 0,
@@ -188,7 +188,7 @@
      "kind": "game",
      "week": 17,
      "round": "Championship",
-     "live": false,
+     "live": true,
      "src": [
       "g1_0",
       "g1_1"
@@ -197,7 +197,7 @@
       {
        "seed": 1,
        "name": "Forced Rankings",
-       "pts": null,
+       "pts": 0.0,
        "odds": 0.603,
        "win": false,
        "lose": false,
@@ -206,7 +206,7 @@
       {
        "seed": 2,
        "name": "Campbell's Shambles",
-       "pts": null,
+       "pts": 3.2,
        "odds": 0.397,
        "win": false,
        "lose": false,
